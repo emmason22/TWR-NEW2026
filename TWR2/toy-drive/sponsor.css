@@ -1,0 +1,111 @@
+:root {
+  --green: #184838;
+  --red: #981f35;
+  --gold: #b59752;
+  color: #202823;
+  background: #fff;
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+body {
+  margin: 0;
+  border-block: 8px solid var(--green);
+}
+
+main {
+  max-width: 900px;
+  margin-inline: auto;
+  padding: clamp(20px, 5vw, 56px);
+}
+
+header,
+footer {
+  color: var(--green);
+  text-align: center;
+}
+
+header img {
+  object-fit: contain;
+}
+
+header p,
+footer p {
+  margin: 0.3rem 0;
+}
+
+.anniversary,
+h1,
+.levels h3 span {
+  color: var(--red);
+}
+
+.anniversary {
+  font-size: clamp(1.3rem, 4vw, 2rem);
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0.2em 0;
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  line-height: 1.12;
+}
+
+h2,
+h3,
+a {
+  color: var(--green);
+}
+
+h2 {
+  border-bottom: 2px solid var(--gold);
+  line-height: 1.2;
+  padding-bottom: 0.4em;
+}
+
+section,
+footer {
+  margin-top: 2.5rem;
+}
+
+.starting-price {
+  text-align: center;
+}
+
+.levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 0.8rem;
+}
+
+.levels article {
+  background: #e6efe9;
+  border-inline-start: 4px solid var(--gold);
+  padding: 1rem 1.15rem;
+}
+
+.levels article:nth-child(even) {
+  background: #f6f2e8;
+}
+
+.levels h3 {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0;
+}
+
+.levels ul {
+  margin-bottom: 0;
+  padding-inline-start: 1.2rem;
+}
+
+footer p {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+address {
+  font-style: normal;
+}
