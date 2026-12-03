@@ -1,62 +1,206 @@
 .toy-drive-sponsor {
-  width: min(1320px, calc(100% - 32px));
-  margin: clamp(16px, 5vw, 56px) auto;
-  padding: clamp(20px, 5vw, 56px);
-  border: 1px solid var(--primary-color);
-  border-radius: 20px;
-  background: var(--bg-white);
-  box-shadow: var(--shadow-lg);
+  --sponsor-paper: #fcf3e1;
+  --sponsor-ink: #2b1b15;
+  --sponsor-red: #782b23;
+  --sponsor-gold: #e2b649;
+  width: min(1360px, calc(100% - 32px));
+  margin: clamp(16px, 4vw, 48px) auto;
 }
 
-.toy-drive-sponsor header,
-.toy-drive-sponsor footer {
-  text-align: center;
+.toy-drive-sponsor :is(h1, h2, h3) {
+  text-shadow: none;
 }
 
-.toy-drive-sponsor header img {
-  margin: 0 auto 1rem;
-  object-fit: contain;
+.sponsor-hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4.5rem);
+  padding: clamp(1.6rem, 5vw, 4.75rem);
+  border: 1px solid rgba(226, 182, 73, 0.5);
+  border-radius: 22px;
+  background: radial-gradient(ellipse at 90% 0%, #672a22, transparent 70%), #261812;
 }
 
-.toy-drive-sponsor .anniversary,
-.toy-drive-sponsor h1,
-.toy-drive-sponsor h2,
-.toy-drive-sponsor .levels h3 span {
-  color: #fbe8a5;
+.sponsor-hero img {
+  width: clamp(100px, 16vw, 190px);
+  height: auto;
 }
 
-.toy-drive-sponsor .anniversary {
-  font-size: clamp(1.1rem, 3vw, 1.5rem);
+.sponsor-hero h1 {
+  max-width: 15ch;
+  margin: 0.2em 0 0.3em;
+  color: #fff2ce;
+  font-size: clamp(2.8rem, 7vw, 6.4rem);
+  line-height: 0.94;
+}
+
+.sponsor-hero p {
+  color: #f4e5c7;
+}
+
+.sponsor-hero .anniversary {
+  color: #fbd576;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sponsor-hero .sponsor-event-date {
   font-weight: 700;
 }
 
-.toy-drive-sponsor h1 {
-  margin: 0.2em 0;
-  font-size: clamp(2rem, 6vw, 4rem);
-  line-height: 1.05;
+.sponsor-tiers,
+.sponsor-more > section {
+  border-radius: 20px;
+  padding: clamp(1.4rem, 4vw, 3.5rem);
+  background: var(--sponsor-paper);
+  color: var(--sponsor-ink);
 }
 
-.toy-drive-sponsor h2 {
+.sponsor-tiers {
+  margin-top: clamp(1rem, 3vw, 2rem);
+}
+
+.sponsor-tiers h2,
+.sponsor-more h2,
+.sponsor-tiers h3 {
+  color: var(--sponsor-red);
+}
+
+.sponsor-tiers h2,
+.sponsor-more h2 {
   margin-bottom: 0.65rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 1px solid var(--primary-color);
+  font-size: clamp(1.8rem, 4vw, 3rem);
 }
 
-.toy-drive-sponsor section,
-.toy-drive-sponsor footer {
-  margin-top: 2.5rem;
+.sponsor-tiers p,
+.sponsor-more p {
+  color: inherit;
 }
 
-.toy-drive-sponsor .starting-price {
-  margin-top: 1rem;
-  text-align: center;
+.sponsor-tiers > p {
+  max-width: 68ch;
+}
+
+.sponsor-tiers .starting-price {
+  margin: 1.35rem 0 0.8rem;
+  font: 700 1rem/1.4 var(--font-primary);
+  letter-spacing: 0.06em;
 }
 
 .toy-drive-sponsor .levels {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.8rem;
-  margin: 1rem 0 1.5rem;
+  gap: clamp(0.85rem, 1.6vw, 1.35rem);
+}
+
+.toy-drive-sponsor .levels article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(1rem, 2vw, 1.6rem);
+  border: 1px solid #e0c9a6;
+  border-top: 4px solid var(--sponsor-red);
+  border-radius: 14px;
+  background: #fffdf7;
+}
+
+.toy-drive-sponsor .levels .community-tier {
+  border-color: #aa771e;
+  border-top-color: var(--sponsor-gold);
+  background: #fff2ce;
+}
+
+.toy-drive-sponsor .levels h3 {
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid #e0c9a6;
+  font-size: 1.55rem;
+}
+
+.toy-drive-sponsor .levels h3 span {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--sponsor-ink);
+  font: 700 clamp(1.8rem, 3vw, 2.6rem)/1.1 var(--font-primary);
+  letter-spacing: -0.04em;
+}
+
+.toy-drive-sponsor .levels article p {
+  margin-bottom: 0.4rem;
+  font-size: 0.94rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.toy-drive-sponsor .levels ul {
+  padding-inline-start: 1.15rem;
+}
+
+.toy-drive-sponsor .levels li + li {
+  margin-top: 0.28rem;
+}
+
+.toy-drive-sponsor .levels li::marker {
+  color: var(--sponsor-red);
+}
+
+.toy-drive-sponsor .community-tier ul {
+  margin-bottom: 1rem;
+}
+
+.toy-drive-sponsor .sponsor-checkout {
+  flex: none;
+  width: 100%;
+  margin-top: auto;
+  border-color: var(--sponsor-red);
+  background: var(--sponsor-red);
+  color: #fff2ce;
+}
+
+.toy-drive-sponsor .sponsor-checkout:hover,
+.toy-drive-sponsor .sponsor-checkout:focus-visible {
+  background: #542018;
+}
+
+.toy-drive-sponsor .sponsor-checkout:focus-visible {
+  outline-color: var(--sponsor-red);
+}
+
+.sponsor-custom {
+  margin-top: 1.65rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e0c9a6;
+}
+
+.sponsor-more {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-top: clamp(1rem, 3vw, 2rem);
+}
+
+.sponsor-more a {
+  color: var(--sponsor-red);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.18em;
+}
+
+.toy-drive-sponsor footer {
+  margin-top: 2.5rem;
+  padding-block: 1.25rem;
+  text-align: center;
+}
+
+.toy-drive-sponsor footer p {
+  color: #fbd576;
+  font-weight: 700;
+}
+
+.toy-drive-sponsor address {
+  font-style: normal;
 }
 
 @media (max-width: 1099px) {
@@ -65,63 +209,14 @@
   }
 }
 
-@media (max-width: 600px) {
-  .toy-drive-sponsor .levels {
+@media (max-width: 620px) {
+  .sponsor-hero,
+  .toy-drive-sponsor .levels,
+  .sponsor-more {
     grid-template-columns: minmax(0, 1fr);
   }
-}
 
-.toy-drive-sponsor .levels article {
-  display: flex;
-  flex-direction: column;
-  padding: 1rem 1.15rem;
-  border-inline-start: 4px solid var(--primary-color);
-  border-radius: 8px;
-  background: var(--bg-light);
-}
-
-.toy-drive-sponsor .levels h3 {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.25rem 1rem;
-  margin: 0 0 0.4rem;
-}
-
-.toy-drive-sponsor .levels ul {
-  padding-inline-start: 1.2rem;
-}
-
-.toy-drive-sponsor a {
-  color: #fbe8a5;
-  text-decoration: underline;
-}
-
-.toy-drive-sponsor .sponsor-checkout {
-  align-self: flex-start;
-  flex: none;
-  margin-top: auto;
-  border: 2px solid #fbe8a5;
-  background: #fbe8a5;
-  color: #211611;
-  text-decoration: none;
-}
-
-.toy-drive-sponsor .levels article:has(.sponsor-checkout) ul {
-  margin-bottom: 1rem;
-}
-
-.toy-drive-sponsor .sponsor-checkout:hover,
-.toy-drive-sponsor .sponsor-checkout:focus-visible {
-  background: #211611;
-  color: #fbe8a5;
-}
-
-.toy-drive-sponsor footer p {
-  font-size: 1.3rem;
-  font-weight: 700;
-}
-
-.toy-drive-sponsor address {
-  font-style: normal;
+  .sponsor-hero {
+    gap: 0.85rem;
+  }
 }
