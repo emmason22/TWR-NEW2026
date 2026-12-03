@@ -391,8 +391,7 @@ textarea:focus-visible {
   border-bottom: 0;
 }
 
-.home-toy-drive-banner,
-.home-toy-drive-countdown {
+.home-toy-drive-banner {
   color: #fff;
   background: linear-gradient(90deg, #621412, #b92e28);
 }
@@ -416,57 +415,85 @@ textarea:focus-visible {
 }
 
 .home-toy-drive-countdown {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 0.85rem clamp(1rem, 4vw, 3rem);
-  padding: clamp(20px, 3vw, 40px) 16px;
-  border-bottom: 2px solid #f1bd45;
+  padding: clamp(28px, 5vw, 60px) 16px;
+  color: #fff8e8;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(214, 69, 47, 0.22), transparent 42%),
+    linear-gradient(180deg, #34221a, #1d130f);
+  border-block: 2px solid rgba(226, 182, 73, 0.8);
   box-shadow: 0 8px 24px rgba(15, 31, 53, 0.22);
   text-align: center;
 }
 
 .home-toy-drive-countdown h2 {
   margin: 0 0 0.25rem;
-  color: #fff;
-  font: 600 clamp(1.25rem, 2.4vw, 1.75rem)/1.15 "Oswald", "Arial Narrow", sans-serif;
+  color: #fff8e8;
+  font: 700 clamp(1.55rem, 3.3vw, 3rem)/1.15 "Oswald", "Arial Narrow", sans-serif;
   text-transform: uppercase;
 }
 
 .home-toy-drive-countdown p {
   margin: 0;
-  color: #fff1cd;
+  color: #f3e7c5;
 }
 
 .home-toy-drive-countdown__clock {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(6px, 1.5vw, 12px);
-  width: min(100%, 700px);
-  margin: 0;
+  gap: clamp(10px, 2vw, 22px);
+  width: min(100%, 900px);
+  margin: clamp(16px, 3vw, 32px) auto 0;
 }
 
 .home-toy-drive-countdown__clock > div {
   display: flex;
   flex-direction: column-reverse;
-  padding: clamp(0.5rem, 1.5vw, 0.9rem) 0.15rem;
-  border: 1px solid #f1bd45;
-  border-radius: 8px;
-  background: #491412;
+  padding: clamp(16px, 3vw, 30px) 8px;
+  border: 1px solid rgba(226, 182, 73, 0.28);
+  border-top: 4px solid #e2b649;
+  background: rgba(13, 39, 71, 0.82);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.45);
 }
 
 .home-toy-drive-countdown__clock dd {
   margin: 0;
-  color: #fff;
-  font: 600 clamp(1.7rem, 6vw, 3.8rem)/1.2 "Oswald", "Arial Narrow", sans-serif;
+  color: #fff8e8;
+  font: 400 clamp(2.8rem, 7vw, 5.7rem)/0.9 "Bangers", "Oswald", sans-serif;
   font-variant-numeric: tabular-nums;
 }
 
 .home-toy-drive-countdown__clock dt {
-  color: #fff1cd;
-  font-size: clamp(0.7rem, 2vw, 1.1rem);
-  font-weight: 600;
+  margin-top: 12px;
+  color: #e2b649;
+  font: 700 clamp(0.72rem, 1.3vw, 0.95rem)/1.2 "Oswald", sans-serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.home-toy-drive-countdown__details {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 44px;
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  background: #e2b649;
+  color: #211611;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-toy-drive-countdown__details:is(:hover, :focus-visible) {
+  background: #fbe8a5;
+  color: #211611;
+}
+
+@media (max-width: 640px) {
+  .home-toy-drive-countdown__clock {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 425px;
+  }
 }
 
 .home-toy-drive-banner:focus-visible {
