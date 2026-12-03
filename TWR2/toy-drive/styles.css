@@ -516,9 +516,10 @@ NAVIGATION
 .hero-poster {
   width: 100%;
   height: auto;
-  border: 1px solid rgba(226, 182, 73, 0.55);
-  border-radius: 12px;
-  box-shadow: var(--shadow-lg);
+  mask-image:
+    linear-gradient(to right, transparent, #000 5%, #000 95%, transparent),
+    linear-gradient(to bottom, transparent, #000 4%, #000 96%, transparent);
+  mask-composite: intersect;
 }
 
 @media (max-width: 760px) {
