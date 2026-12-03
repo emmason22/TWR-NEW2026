@@ -60,47 +60,6 @@
     });
   });
 
-  const countdown = document.querySelector("[data-event-countdown]");
-
-  if (countdown) {
-    const eventTime = new Date(countdown.dataset.eventDate).getTime();
-    const days = countdown.querySelector("[data-countdown-days]");
-    const hours = countdown.querySelector("[data-countdown-hours]");
-    const minutes = countdown.querySelector("[data-countdown-minutes]");
-    const seconds = countdown.querySelector("[data-countdown-seconds]");
-    const status = countdown.querySelector("[data-countdown-status]");
-    let countdownTimer;
-
-    const setValue = function (element, value) {
-      if (element) element.textContent = String(value).padStart(2, "0");
-    };
-
-    const updateCountdown = function () {
-      const remaining = eventTime - Date.now();
-
-      if (!Number.isFinite(eventTime) || remaining <= 0) {
-        setValue(days, 0);
-        setValue(hours, 0);
-        setValue(minutes, 0);
-        setValue(seconds, 0);
-        if (status) status.textContent = "The 27th Annual Toy Drive has begun.";
-        if (countdownTimer) window.clearInterval(countdownTimer);
-        return;
-      }
-
-      const totalSeconds = Math.floor(remaining / 1000);
-      setValue(days, Math.floor(totalSeconds / 86400));
-      setValue(hours, Math.floor((totalSeconds % 86400) / 3600));
-      setValue(minutes, Math.floor((totalSeconds % 3600) / 60));
-      setValue(seconds, totalSeconds % 60);
-    };
-
-    updateCountdown();
-    if (Number.isFinite(eventTime) && eventTime > Date.now()) {
-      countdownTimer = window.setInterval(updateCountdown, 1000);
-    }
-  }
-
   const copyStatus = document.getElementById("copyStatus");
 
   const fallbackCopy = function (value) {

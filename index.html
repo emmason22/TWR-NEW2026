@@ -39,7 +39,7 @@
   </script>
   <!-- End MailerLite Universal -->
   <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="refresh.css?v=95" />
+  <link rel="stylesheet" href="refresh.css?v=97" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -169,6 +169,19 @@
       <span class="home-toy-drive-banner__date">December 14</span>
       <span class="home-toy-drive-banner__action">Click Here for Info <span aria-hidden="true">→</span></span>
     </a>
+
+    <section class="home-toy-drive-countdown" aria-labelledby="home-countdown-title" data-event-countdown data-event-date="2026-12-14T19:00:00-06:00" data-countdown-complete="The 27th Annual Toy Drive has begun.">
+      <div>
+        <h2 id="home-countdown-title">Toy Drive Countdown</h2>
+        <p data-countdown-status role="status"><time datetime="2026-12-14T19:00:00-06:00">December 14, 2026 · 7:00 PM CT</time></p>
+      </div>
+      <dl class="home-toy-drive-countdown__clock">
+        <div><dt>Days</dt><dd data-countdown-days>–</dd></div>
+        <div><dt>Hours</dt><dd data-countdown-hours>–</dd></div>
+        <div><dt>Minutes</dt><dd data-countdown-minutes>–</dd></div>
+        <div><dt>Seconds</dt><dd data-countdown-seconds>–</dd></div>
+      </dl>
+    </section>
 
     <section class="home-event-flyer" aria-label="Website Launch Party and Fundraiser flyer" data-expires-at="2026-06-23T00:00:00-05:00">
       <div class="container">
@@ -465,5 +478,6 @@
   <script src="script.js?v=4" defer></script>
   <script src="app.js?v=58" defer></script>
   <script src="scripts/home-banner.js?v=1" defer></script>
+  <script src="scripts/event-countdown.js" defer></script>
 </body>
 </html>
