@@ -1095,6 +1095,10 @@ CHARITIES SECTION — LOGOS + DONATE QR
   padding-inline: clamp(1rem, 5vw, 4rem);
 }
 
+.toy-drop-off :is(h1, h2, h3, p, a) {
+  text-shadow: none;
+}
+
 .toy-drop-off__intro {
   max-width: 780px;
   margin: 0 auto clamp(2rem, 5vw, 4rem);
@@ -1132,7 +1136,7 @@ CHARITIES SECTION — LOGOS + DONATE QR
   padding: clamp(1.25rem, 3vw, 2rem);
   border-top: 4px solid var(--primary-color);
   border-radius: 12px;
-  background: #fff8e3;
+  background: #fff;
   color: #132435;
   box-shadow: var(--shadow-md);
 }
