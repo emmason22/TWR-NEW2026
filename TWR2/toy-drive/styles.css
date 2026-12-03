@@ -493,16 +493,13 @@ NAVIGATION
   border-width: 2px;
 }
 
-.hero-event__actions .hero-event__primary,
-.toy-drive-donation-links .event-action-btn {
+.hero-event__actions .hero-event__primary {
   background: var(--primary-color);
   color: #211611;
 }
 
 .hero-event__actions .hero-event__primary:hover,
-.hero-event__actions .hero-event__primary:focus-visible,
-.toy-drive-donation-links .event-action-btn:hover,
-.toy-drive-donation-links .event-action-btn:focus-visible {
+.hero-event__actions .hero-event__primary:focus-visible {
   background: #fbe8a5;
   color: #211611;
 }
@@ -1230,17 +1227,6 @@ CHARITIES SECTION — LOGOS + DONATE QR
   margin-bottom: var(--spacing-xs);
   text-transform: uppercase;
   text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
-}
-
-.toy-drive-donation-links {
-  max-width: 820px;
-  padding-block: clamp(2.5rem, 10vw, 6rem);
-  text-align: center;
-}
-
-.toy-drive-donation-links .donate-title {
-  margin-bottom: var(--spacing-md);
-  font-size: clamp(2.4rem, 7vw, 4rem);
 }
 
 .toy-drive-raised {

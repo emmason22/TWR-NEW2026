@@ -12,7 +12,7 @@
     #03132d;
 }
 
-.qr-showcase[data-qr-donations] :is(h2, h3) {
+.qr-showcase[data-qr-donations] :is(h1, h2, h3) {
   margin: 0;
   color: var(--qr-gold);
   font: italic 700 clamp(44px, 5vw, 70px)/1 "Oswald", "Arial Narrow", sans-serif;

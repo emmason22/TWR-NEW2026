@@ -5,18 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Donate Now | 2026 Toy Drive</title>
   <link rel="canonical" href="https://tonightweride.org/TWR2/toy-drive/donate.html" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&amp;family=Roboto:wght@400;700&amp;display=swap" />
-  <link rel="stylesheet" href="styles.css?v=29" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&amp;family=Oswald:wght@500;600;700&amp;family=Roboto:wght@300;400;700&amp;display=swap" />
+  <link rel="stylesheet" href="styles.css?v=30" />
+  <link rel="stylesheet" href="../../donation-qr.css?v=2" />
 </head>
 <body>
-  <main class="container toy-drive-donation-links">
-    <h1 class="donate-title">Donate Now</h1>
-    <p class="toy-drive-raised"><strong>$400.00</strong> raised for the 2026 Toy Drive</p>
-    <nav class="event-actions" aria-label="Donation links">
-      <a class="event-action-btn" href="https://venmo.com/u/ChadDsToyDrive" target="_blank" rel="noopener noreferrer">Donate with Venmo <span aria-hidden="true">↗</span></a>
-      <a class="event-action-btn" href="https://www.paypal.com/qrcodes/managed/06c3cd0a-9242-48e8-8a96-7f60c355a00d?utm_source=payandgetpaid" target="_blank" rel="noopener noreferrer">Donate with PayPal <span aria-hidden="true">↗</span></a>
-      <a class="event-action-btn" href="https://enroll.zellepay.com/qr-codes/?data=eyJuYW1lIjoiVE9OSUdIVCBXRSBSSURFIiwidG9rZW4iOiJjaGFkQHRvbmlnaHR3ZXJpZGUub3JnIiwiYWN0aW9uIjoicGF5bWVudCJ9" target="_blank" rel="noopener noreferrer">Donate with Zelle <span aria-hidden="true">↗</span></a>
-    </nav>
+  <main class="container">
+    <section id="donate" class="donate-section qr-showcase" aria-labelledby="donation-qr-title" data-qr-donations>
+      <div>
+        <h1 id="donation-qr-title">Donate</h1>
+        <p>Scan or click to donate</p>
+        <p class="toy-drive-raised"><strong>$400.00</strong> raised for the 2026 Toy Drive</p>
+      </div>
+      <div class="donation-qr-grid">
+        <article class="donation-qr-card">
+          <a class="qr-image-link" href="VenmoQR.jpg" target="_blank" rel="noopener noreferrer" aria-label="View Venmo donation QR code">
+            <img src="../../assets/optimized/venmo-qr-520.png" alt="Venmo donation QR code" loading="lazy" decoding="async" />
+          </a>
+          <strong class="donation-qr-card__name">Venmo</strong>
+          <div class="qr-brand qr-brand--venmo" aria-hidden="true"><img src="../../assets/optimized/venmo-logo-160.webp" alt="" width="160" height="160" loading="lazy" /></div>
+          <span class="donation-qr-card__handle">@ChadDsToyDrive</span>
+          <a class="donation-qr-card__action" href="https://venmo.com/u/ChadDsToyDrive" target="_blank" rel="noopener noreferrer">Donate with Venmo <span aria-hidden="true">↗</span></a>
+          <a class="qr-view-link" href="VenmoQR.jpg" target="_blank" rel="noopener noreferrer">View QR code</a>
+        </article>
+        <article class="donation-qr-card">
+          <a class="qr-image-link" href="../../assets/optimized/paypal-business-qr.png" target="_blank" rel="noopener noreferrer" aria-label="View PayPal donation QR code">
+            <img src="../../assets/optimized/paypal-business-qr.png" alt="PayPal donation QR code" loading="lazy" decoding="async" />
+          </a>
+          <strong class="donation-qr-card__name">PayPal</strong>
+          <div class="qr-brand qr-brand--paypal" aria-hidden="true"><img src="paypal.svg" alt="" width="64" height="64" loading="lazy" /><span>Pay<span>Pal</span></span></div>
+          <a class="donation-qr-card__action" href="https://www.paypal.com/qrcodes/managed/06c3cd0a-9242-48e8-8a96-7f60c355a00d?utm_source=payandgetpaid" target="_blank" rel="noopener noreferrer">Donate with PayPal <span aria-hidden="true">↗</span></a>
+          <a class="qr-view-link" href="../../assets/optimized/paypal-business-qr.png" target="_blank" rel="noopener noreferrer">View QR code</a>
+        </article>
+        <article class="donation-qr-card qr-option--featured">
+          <span class="qr-feature-badge">No fees*</span>
+          <a class="qr-image-link" href="../../assets/optimized/zelle-business-qr.png" target="_blank" rel="noopener noreferrer" aria-label="View Zelle donation QR code">
+            <img src="../../assets/optimized/zelle-business-qr.png" alt="Zelle donation QR code" loading="lazy" decoding="async" />
+          </a>
+          <strong class="donation-qr-card__name">Zelle</strong>
+          <div class="qr-brand qr-brand--zelle" aria-hidden="true"><img src="../../assets/optimized/zelle-logo-white.png" alt="" loading="lazy" /></div>
+          <span class="donation-qr-card__handle">chad@tonightweride.org</span>
+          <a class="donation-qr-card__action" href="https://enroll.zellepay.com/qr-codes/?data=eyJuYW1lIjoiVE9OSUdIVCBXRSBSSURFIiwidG9rZW4iOiJjaGFkQHRvbmlnaHR3ZXJpZGUub3JnIiwiYWN0aW9uIjoicGF5bWVudCJ9" target="_blank" rel="noopener noreferrer">Donate with Zelle <span aria-hidden="true">↗</span></a>
+          <a class="qr-view-link" href="../../assets/optimized/zelle-business-qr.png" target="_blank" rel="noopener noreferrer">View QR code</a>
+          <button class="qr-copy-email" type="button" data-copy-zelle="chad@tonightweride.org">Copy Zelle email</button>
+        </article>
+      </div>
+      <p class="qr-donation-status" role="status" aria-live="polite"></p>
+      <p class="qr-fee-note">*Zelle typically has no consumer fees. Check with your bank or credit union for any applicable fees.</p>
+    </section>
   </main>
+  <script src="../../scripts/donation-qr.js?v=2" defer></script>
 </body>
 </html>
