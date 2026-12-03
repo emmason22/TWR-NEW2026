@@ -871,8 +871,6 @@ CHARITIES SECTION — LOGOS + DONATE QR
   justify-items: center;
   gap: 0.5rem;
   padding: 0.85rem;
-  border: 1px solid #ddc7a6;
-  border-radius: 10px;
   text-align: center;
   font-weight: 700;
 }
