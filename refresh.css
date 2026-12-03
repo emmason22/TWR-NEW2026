@@ -391,6 +391,12 @@ textarea:focus-visible {
   border-bottom: 0;
 }
 
+.home-toy-drive-banner,
+.home-toy-drive-countdown {
+  color: #fff;
+  background: linear-gradient(90deg, #621412, #b92e28);
+}
+
 .home-toy-drive-banner {
   position: sticky;
   top: var(--home-header-height, 113px);
@@ -400,12 +406,6 @@ textarea:focus-visible {
   align-items: center;
   gap: clamp(16px, 2vw, 28px);
   padding: 26px clamp(18px, 3vw, 48px);
-  border-bottom: 2px solid #f1bd45;
-  box-shadow: 0 8px 24px rgba(15, 31, 53, 0.22);
-  color: #fff;
-  background:
-    linear-gradient(90deg, rgba(98, 20, 18, 0.98), rgba(185, 46, 40, 0.94)),
-    #b92e28;
   text-decoration: none;
   transition: filter 180ms ease, transform 180ms ease;
 }
@@ -421,51 +421,51 @@ textarea:focus-visible {
   justify-content: center;
   align-items: center;
   gap: 0.85rem clamp(1rem, 4vw, 3rem);
-  padding: clamp(16px, 2.5vw, 28px) 16px;
-  color: var(--rf-ink);
-  background: var(--rf-paper);
-  border-bottom: 1px solid var(--rf-line);
+  padding: clamp(20px, 3vw, 40px) 16px;
+  border-bottom: 2px solid #f1bd45;
+  box-shadow: 0 8px 24px rgba(15, 31, 53, 0.22);
   text-align: center;
 }
 
 .home-toy-drive-countdown h2 {
   margin: 0 0 0.25rem;
+  color: #fff;
   font: 600 clamp(1.25rem, 2.4vw, 1.75rem)/1.15 "Oswald", "Arial Narrow", sans-serif;
   text-transform: uppercase;
 }
 
 .home-toy-drive-countdown p {
   margin: 0;
-  color: var(--rf-slate);
+  color: #fff1cd;
 }
 
 .home-toy-drive-countdown__clock {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(6px, 1.5vw, 12px);
-  width: min(100%, 350px);
+  width: min(100%, 700px);
   margin: 0;
 }
 
 .home-toy-drive-countdown__clock > div {
   display: flex;
   flex-direction: column-reverse;
-  padding: 0.45rem 0.15rem;
-  border: 1px solid var(--rf-line);
+  padding: clamp(0.5rem, 1.5vw, 0.9rem) 0.15rem;
+  border: 1px solid #f1bd45;
   border-radius: 8px;
-  background: #fff;
+  background: #491412;
 }
 
 .home-toy-drive-countdown__clock dd {
   margin: 0;
-  color: var(--rf-blue-deep);
-  font: 600 clamp(1.4rem, 3vw, 1.9rem)/1.2 "Oswald", "Arial Narrow", sans-serif;
+  color: #fff;
+  font: 600 clamp(1.7rem, 6vw, 3.8rem)/1.2 "Oswald", "Arial Narrow", sans-serif;
   font-variant-numeric: tabular-nums;
 }
 
 .home-toy-drive-countdown__clock dt {
-  color: var(--rf-slate);
-  font-size: 0.75rem;
+  color: #fff1cd;
+  font-size: clamp(0.7rem, 2vw, 1.1rem);
   font-weight: 600;
 }
 
