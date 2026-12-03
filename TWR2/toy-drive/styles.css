@@ -450,12 +450,15 @@ NAVIGATION
   transform: translateY(-6px) rotate(-45deg);
 }
 
-/* Event introduction and uncropped poster */
+/* Event introduction and full-height poster */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
-  align-items: center;
-  gap: clamp(1.5rem, 5vw, 4.5rem);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.hero-event {
+  align-self: center;
   padding-block: clamp(2rem, 5vw, 4rem);
 }
 
@@ -508,30 +511,37 @@ NAVIGATION
 }
 
 .hero-poster-frame {
-  display: block;
-  width: min(100%, 420px);
-  justify-self: end;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  aspect-ratio: 2 / 3;
 }
 
 .hero-poster {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   mask-image:
-    linear-gradient(to right, transparent, #000 5%, #000 95%, transparent),
-    linear-gradient(to bottom, transparent, #000 4%, #000 96%, transparent);
+    linear-gradient(to right, transparent, #000 19%, #000 91%, transparent),
+    linear-gradient(to bottom, transparent, #000 7%, #000 90%, transparent);
   mask-composite: intersect;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 850px) {
   .hero {
     grid-template-columns: 1fr;
   }
 
   .hero-poster-frame {
-    width: min(100%, 320px);
+    width: min(100%, 440px);
     justify-self: center;
   }
-}
+
+  .hero-poster {
+    object-fit: contain;
+    mask-image:
+      linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
+      linear-gradient(to bottom, transparent, #000 6%, #000 92%, transparent);
+  }
 }
 
 /* =============================================
