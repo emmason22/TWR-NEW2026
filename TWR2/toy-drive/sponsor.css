@@ -41,6 +41,16 @@
   max-width: 68ch;
 }
 
+.sponsor-tiers .sponsor-deadline {
+  width: fit-content;
+  margin: 0 0 0.6rem;
+  padding: 0.4rem 0.75rem;
+  border-inline-start: 3px solid #a52143;
+  border-radius: 4px;
+  background: #f8e0e7;
+  color: #591327;
+}
+
 .sponsor-tiers .starting-price {
   margin: 1.35rem 0 0.8rem;
   font: 700 1rem/1.4 var(--font-primary);
@@ -54,34 +64,41 @@
 }
 
 .toy-drive-sponsor .levels article {
+  --tier-padding: clamp(1rem, 2vw, 1.6rem);
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: clamp(1rem, 2vw, 1.6rem);
+  padding: var(--tier-padding);
   border: 1px solid #e0c9a6;
-  border-top: 4px solid var(--sponsor-red);
   border-radius: 14px;
   background: #fffdf7;
+  box-shadow: 0 8px 22px rgba(62, 28, 19, 0.15);
 }
 
 .toy-drive-sponsor .levels .community-tier {
   border-color: #aa771e;
-  border-top-color: var(--sponsor-gold);
   background: #fff2ce;
 }
 
 .toy-drive-sponsor .levels h3 {
-  padding-bottom: 0.75rem;
-  margin-bottom: 0.75rem;
-  border-bottom: 1px solid #e0c9a6;
-  font-size: 1.55rem;
+  margin: calc(0px - var(--tier-padding)) calc(0px - var(--tier-padding)) 1rem;
+  padding: var(--tier-padding);
+  border-radius: 13px 13px 0 0;
+  background: var(--sponsor-red);
+  color: #fff2ce;
+  font-size: 1.65rem;
+}
+
+.toy-drive-sponsor .community-tier h3 {
+  background: var(--sponsor-gold);
+  color: var(--sponsor-ink);
 }
 
 .toy-drive-sponsor .levels h3 span {
   display: block;
-  margin-top: 0.3rem;
-  color: var(--sponsor-ink);
-  font: 700 clamp(1.8rem, 3vw, 2.6rem)/1.1 var(--font-primary);
+  margin-top: 0.45rem;
+  color: inherit;
+  font: 700 clamp(2.15rem, 3vw, 3rem)/1.05 var(--font-primary);
   letter-spacing: -0.04em;
 }
 
@@ -111,6 +128,7 @@
 .toy-drive-sponsor .sponsor-checkout {
   flex: none;
   width: 100%;
+  min-height: 56px;
   margin-top: auto;
   border-color: var(--sponsor-red);
   background: var(--sponsor-red);
@@ -123,7 +141,18 @@
 }
 
 .toy-drive-sponsor .sponsor-checkout:focus-visible {
-  outline-color: var(--sponsor-red);
+  outline: 2px solid var(--sponsor-red);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .toy-drive-sponsor .sponsor-checkout {
+    transition: background-color 150ms ease, box-shadow 150ms ease;
+  }
+}
+
+.toy-drive-sponsor .sponsor-checkout:is(:hover, :focus-visible) {
+  transform: none;
 }
 
 .sponsor-custom {
