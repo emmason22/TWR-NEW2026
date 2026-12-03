@@ -1195,6 +1195,13 @@ CHARITIES SECTION — LOGOS + DONATE QR
   text-decoration: underline;
 }
 
+.toy-drop-off__card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-top: auto;
+}
+
 .donate-section {
   margin-block: var(--spacing-xl);
   scroll-margin-top: calc(112px + var(--toy-drive-nav-height, 0px));
