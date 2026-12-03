@@ -450,87 +450,87 @@ NAVIGATION
   transform: translateY(-6px) rotate(-45deg);
 }
 
-/* =============================================
-HERO – IMAGE HERO THAT FILLS SCREEN ON DESKTOP
-WITHOUT CROPPING WIDTH
-============================================= */
-
+/* Event introduction and uncropped poster */
 .hero {
-  width: 100%;
-  background: #020610;
-  padding: 0;
-  margin: 0;
-  position: relative;
-  isolation: isolate;
-
-  min-height: auto;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
   align-items: center;
-  justify-content: center;
-
-  overflow: hidden;
+  gap: clamp(1.5rem, 5vw, 4.5rem);
+  padding-block: clamp(2rem, 5vw, 4rem);
 }
 
-.hero::before,
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: auto;
-  z-index: 0;
-  pointer-events: none;
+.hero-event h1 {
+  color: #fbe8a5;
+  font-size: clamp(2.65rem, 6.6vw, 5.4rem);
+  line-height: 0.98;
+  margin: 0.45rem 0 1rem;
 }
 
-.hero::before {
-  width: clamp(360px, 46vw, 760px);
-  height: clamp(220px, 34vw, 460px);
-  left: 50%;
-  top: 8%;
-  transform: translateX(-50%);
-  background: radial-gradient(circle, rgba(78, 139, 255, 0.28) 0%, rgba(78, 139, 255, 0) 70%);
+.hero-event__date {
+  color: #fbe8a5;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 700;
 }
 
-.hero::after {
-  width: clamp(280px, 32vw, 520px);
-  height: clamp(160px, 18vw, 300px);
-  left: 50%;
-  bottom: 4%;
-  transform: translateX(-50%);
-  background: radial-gradient(circle, rgba(226, 182, 73, 0.16) 0%, rgba(226, 182, 73, 0) 72%);
+.hero-event__actions,
+.hero-event__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+}
+
+.hero-event__actions .event-action-btn {
+  flex: 0 1 auto;
+  border-width: 2px;
+}
+
+.hero-event__actions .hero-event__primary,
+.toy-drive-donation-links .event-action-btn {
+  background: var(--primary-color);
+  color: #211611;
+}
+
+.hero-event__actions .hero-event__primary:hover,
+.hero-event__actions .hero-event__primary:focus-visible,
+.toy-drive-donation-links .event-action-btn:hover,
+.toy-drive-donation-links .event-action-btn:focus-visible {
+  background: #fbe8a5;
+  color: #211611;
+}
+
+.hero-event__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #fbe8a5;
+  text-underline-offset: 0.25em;
 }
 
 .hero-poster-frame {
-  width: min(100%, 1024px);
   display: block;
-  position: relative;
-  z-index: 1;
-}
-
-.hero-poster-frame::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background:
-    linear-gradient(90deg, #020610 0%, rgba(2, 6, 16, 0) 6%, rgba(2, 6, 16, 0) 94%, #020610 100%),
-    linear-gradient(0deg, #020610 0%, rgba(2, 6, 16, 0) 4%, rgba(2, 6, 16, 0) 96%, #020610 100%);
+  width: min(100%, 420px);
+  justify-self: end;
 }
 
 .hero-poster {
   width: 100%;
-  max-width: none;
   height: auto;
-  display: block;
-  position: relative;
-  z-index: 1;
+  border: 1px solid rgba(226, 182, 73, 0.55);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
 
-  /* No forced cropping by height */
-  max-height: none;
-  object-fit: contain; /* shows full poster, no cropping */
-  border-radius: 0;
-  border: 0;
-  box-shadow: none;
-  filter: saturate(1.03) contrast(1.02);
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-poster-frame {
+    width: min(100%, 320px);
+    justify-self: center;
+  }
+}
 }
 
 /* =============================================
@@ -1155,7 +1155,16 @@ CHARITIES SECTION — LOGOS + DONATE QR
   line-height: 1.15;
 }
 
+.toy-drop-off__locations p {
+  margin-bottom: 0.8rem;
+}
+
 .toy-drop-off__locations a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 44px;
+  font-weight: 700;
   margin-top: auto;
   color: inherit;
   text-decoration: underline;
@@ -1163,7 +1172,7 @@ CHARITIES SECTION — LOGOS + DONATE QR
 
 .donate-section {
   margin-block: var(--spacing-xl);
-  scroll-margin-top: 240px;
+  scroll-margin-top: 112px;
   text-align: center;
 }
 
@@ -1779,26 +1788,8 @@ RESPONSIVE
 }
 
 @media (max-width: 640px) {
-  .hero {
-    /* Allow hero to be natural height on very small phones
-       while still not cropping width */
-    min-height: auto;
-    padding: 0;
-  }
-
-  .hero-poster {
-    width: 100%;
-    max-width: none;
-    height: auto;
-    max-height: none;
-    object-fit: contain;
-    border-radius: 0;
-    border: 0;
-    box-shadow: none;
-  }
-
   .container {
-    padding: 0 var(--spacing-md);
+    padding-inline: var(--spacing-md);
   }
 
   .event-actions {

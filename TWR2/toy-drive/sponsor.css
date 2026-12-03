@@ -72,6 +72,8 @@
 }
 
 .toy-drive-sponsor .levels article {
+  display: flex;
+  flex-direction: column;
   padding: 1rem 1.15rem;
   border-inline-start: 4px solid var(--primary-color);
   border-radius: 8px;
@@ -96,11 +98,17 @@
 }
 
 .toy-drive-sponsor .sponsor-checkout {
-  margin-top: 1rem;
+  align-self: flex-start;
+  flex: none;
+  margin-top: auto;
   border: 2px solid #fbe8a5;
   background: #fbe8a5;
   color: #211611;
   text-decoration: none;
+}
+
+.toy-drive-sponsor .levels article:has(.sponsor-checkout) ul {
+  margin-bottom: 1rem;
 }
 
 .toy-drive-sponsor .sponsor-checkout:hover,

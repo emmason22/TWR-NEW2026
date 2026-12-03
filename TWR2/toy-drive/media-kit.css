@@ -260,6 +260,10 @@ a {
   margin-top: 34px;
 }
 
+.media-downloads {
+  scroll-margin-top: 110px;
+}
+
 .button {
   display: inline-flex;
   min-height: 48px;
