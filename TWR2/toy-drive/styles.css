@@ -1092,6 +1092,43 @@ CHARITIES SECTION — LOGOS + DONATE QR
 
 /* Donate QR Section */
 
+.toy-drop-off {
+  margin-block: var(--spacing-xl);
+  scroll-margin-top: 290px;
+}
+
+.toy-drop-off__locations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.toy-drop-off__locations li {
+  padding: 1.25rem;
+  border-radius: 12px;
+  background: #fff8e3;
+  color: #132435;
+}
+
+.toy-drop-off__locations img {
+  display: block;
+  width: min(180px, 100%);
+  height: 80px;
+  object-fit: contain;
+  margin: 0 auto 1rem;
+}
+
+.toy-drop-off__locations h3 {
+  margin: 0 0 0.4rem;
+}
+
+.toy-drop-off__locations a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .donate-section {
   margin-block: var(--spacing-xl);
   scroll-margin-top: 240px;
@@ -1582,6 +1619,10 @@ RESPONSIVE
 
   .donate-bar {
     position: static;
+  }
+
+  .toy-drop-off {
+    scroll-margin-top: 100px;
   }
 
   .donate-section {
