@@ -25,6 +25,7 @@
 .sponsor-hero img {
   width: clamp(100px, 16vw, 190px);
   height: auto;
+  mix-blend-mode: screen;
 }
 
 .sponsor-hero h1 {

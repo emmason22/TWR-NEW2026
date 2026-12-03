@@ -90,6 +90,11 @@ a {
   object-fit: contain;
 }
 
+.kit-logo,
+.kit-footer img {
+  mix-blend-mode: screen;
+}
+
 .kit-nav {
   display: flex;
   align-items: center;

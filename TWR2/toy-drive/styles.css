@@ -450,6 +450,11 @@ NAVIGATION
   transform: translateY(-6px) rotate(-45deg);
 }
 
+.site-header .brand-logo,
+.footer-logo-img {
+  mix-blend-mode: screen;
+}
+
 /* Event introduction and full-height poster */
 .hero {
   display: grid;
