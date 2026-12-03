@@ -4,8 +4,8 @@
   --cream: #fbf1dd;
   --cream-2: #efdfc3;
   --gold: #f1bd45;
-  --red: #b92e28;
-  --red-dark: #91211d;
+  --red: #a52143;
+  --red-dark: #74152f;
   --ink: #10202b;
   --white: #ffffff;
   --line: rgba(16, 32, 43, 0.18);
@@ -152,7 +152,7 @@ a {
 
 .hero__wash {
   background:
-    linear-gradient(90deg, rgba(98, 20, 18, 0.98) 0%, rgba(133, 30, 26, 0.9) 30%, rgba(133, 30, 26, 0.56) 50%, rgba(133, 30, 26, 0.16) 70%, rgba(133, 30, 26, 0) 84%);
+    linear-gradient(90deg, rgba(89, 15, 39, 0.98) 0%, rgba(116, 21, 47, 0.9) 30%, rgba(116, 21, 47, 0.56) 50%, rgba(116, 21, 47, 0.16) 70%, rgba(116, 21, 47, 0) 84%);
 }
 
 .hero__content {
@@ -804,7 +804,7 @@ a {
   padding: 30px 26px;
   border-right: 1px solid rgba(255, 255, 255, 0.18);
   border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-  background: rgba(98, 20, 18, 0.09);
+  background: rgba(89, 15, 39, 0.09);
 }
 
 .value-card__number {
@@ -1331,7 +1331,7 @@ a {
 
   .hero__wash {
     background:
-      linear-gradient(90deg, rgba(98, 20, 18, 0.98) 0%, rgba(133, 30, 26, 0.86) 34%, rgba(133, 30, 26, 0.44) 58%, rgba(133, 30, 26, 0.1) 80%, rgba(133, 30, 26, 0) 94%);
+      linear-gradient(90deg, rgba(89, 15, 39, 0.98) 0%, rgba(116, 21, 47, 0.86) 34%, rgba(116, 21, 47, 0.44) 58%, rgba(116, 21, 47, 0.1) 80%, rgba(116, 21, 47, 0) 94%);
   }
 
   .hero {
@@ -1406,7 +1406,7 @@ a {
 
   .hero__wash {
     background:
-      linear-gradient(90deg, rgba(98, 20, 18, 0.92) 0%, rgba(133, 30, 26, 0.45) 42%, rgba(133, 30, 26, 0) 72%),
+      linear-gradient(90deg, rgba(89, 15, 39, 0.92) 0%, rgba(116, 21, 47, 0.45) 42%, rgba(116, 21, 47, 0) 72%),
       linear-gradient(0deg, rgba(33, 22, 17, 1) 0%, rgba(33, 22, 17, 0.78) 54%, rgba(33, 22, 17, 0.08) 100%);
   }
 

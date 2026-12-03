@@ -8,7 +8,7 @@
   z-index: 140;
   min-height: var(--toy-drive-nav-height);
   border-block: 1px solid #8d632c;
-  background: #2b1913;
+  background: #62172d;
 }
 
 .site-header .toy-drive-sticky {
@@ -41,7 +41,7 @@
 }
 
 .toy-drive-sticky a:is(:hover, :focus-visible) {
-  background: #503025;
+  background: #84203e;
   color: #fff;
 }
 

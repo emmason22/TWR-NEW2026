@@ -48,7 +48,7 @@ body {
   line-height: 1.65;
   color: var(--text-dark);
   min-height: 100vh;
-  background: radial-gradient(ellipse at 50% 0%, #54271a, transparent 52rem), #1d130f;
+  background: radial-gradient(ellipse at 50% 0%, #62172d, transparent 52rem), #211519;
 }
 
 .visually-hidden {
@@ -555,8 +555,8 @@ EVENT COUNTDOWN
   padding: clamp(42px, 6vw, 76px) 0;
   color: var(--text-dark);
   background:
-    radial-gradient(circle at 50% 0%, rgba(214, 69, 47, 0.22), transparent 42%),
-    linear-gradient(180deg, #34221a 0%, #1d130f 100%);
+    radial-gradient(ellipse at 50% 0%, #74152f, transparent 72%),
+    #22161a;
   border-top: 2px solid rgba(226, 182, 73, 0.8);
   border-bottom: 2px solid rgba(226, 182, 73, 0.8);
   overflow: hidden;
@@ -714,8 +714,18 @@ DONATE NOW BAR – STICKY GOLD STRIP BELOW HERO
 .event-action-btn:hover,
 .event-action-btn:focus-visible {
   background: #3a241c;
-  box-shadow: var(--shadow-lg);
+  box-shadow: 0 0 0 2px rgba(241, 189, 69, 0.45), var(--shadow-lg);
   transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .event-action-btn {
+    transition: none;
+  }
+
+  .event-action-btn:is(:hover, :focus-visible) {
+    transform: none;
+  }
 }
 
 .event-action-btn:focus-visible {
@@ -1213,7 +1223,7 @@ CHARITIES SECTION — LOGOS + DONATE QR
 }
 
 .donate-section.qr-showcase[data-qr-donations] {
-  background: radial-gradient(ellipse at top, #55231d, #211611 75%);
+  background: radial-gradient(ellipse at top, #64172d, #211519 75%);
 }
 
 .donate-section.qr-showcase[data-qr-donations] .donation-qr-card {

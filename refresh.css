@@ -393,7 +393,7 @@ textarea:focus-visible {
 
 .home-toy-drive-banner {
   color: #fff;
-  background: linear-gradient(90deg, #621412, #b92e28);
+  background: linear-gradient(90deg, #74152f, #ad2346);
 }
 
 .home-toy-drive-banner {
@@ -418,8 +418,8 @@ textarea:focus-visible {
   padding: clamp(28px, 5vw, 60px) 16px;
   color: #fff8e8;
   background:
-    radial-gradient(circle at 50% 0%, rgba(214, 69, 47, 0.22), transparent 42%),
-    linear-gradient(180deg, #34221a, #1d130f);
+    radial-gradient(ellipse at 50% 0%, #74152f, transparent 72%),
+    #22161a;
   border-block: 2px solid rgba(226, 182, 73, 0.8);
   box-shadow: 0 8px 24px rgba(15, 31, 53, 0.22);
   text-align: center;
@@ -487,6 +487,11 @@ textarea:focus-visible {
 .home-toy-drive-countdown__details:is(:hover, :focus-visible) {
   background: #fbe8a5;
   color: #211611;
+}
+
+.home-toy-drive-countdown__details:focus-visible {
+  outline: 2px solid #fff8e8;
+  outline-offset: 3px;
 }
 
 @media (max-width: 640px) {
