@@ -1093,7 +1093,24 @@ CHARITIES SECTION — LOGOS + DONATE QR
 /* Donate QR Section */
 
 .toy-drop-off {
-  margin-block: var(--spacing-xl);
+  max-width: 1440px;
+  margin-block: clamp(2rem, 6vw, 5rem);
+  padding-inline: clamp(1rem, 5vw, 4rem);
+}
+
+.toy-drop-off__intro {
+  max-width: 780px;
+  margin: 0 auto clamp(2rem, 5vw, 4rem);
+  text-align: center;
+}
+
+.toy-drop-off__intro p {
+  margin-top: 0.75rem;
+}
+
+.toy-drop-off h2 {
+  color: #fbe8a5;
+  margin-bottom: 0.75rem;
 }
 
 .toy-drop-off h1 {
@@ -1104,32 +1121,41 @@ CHARITIES SECTION — LOGOS + DONATE QR
 
 .toy-drop-off__locations {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 325px), 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin-bottom: clamp(2rem, 4vw, 3rem);
   padding: 0;
   list-style: none;
 }
 
 .toy-drop-off__locations li {
-  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-top: 4px solid var(--primary-color);
   border-radius: 12px;
   background: #fff8e3;
   color: #132435;
+  box-shadow: var(--shadow-md);
 }
 
 .toy-drop-off__locations img {
   display: block;
-  width: min(180px, 100%);
-  height: 80px;
+  width: min(220px, 100%);
+  height: 96px;
   object-fit: contain;
   margin: 0 auto 1rem;
 }
 
 .toy-drop-off__locations h3 {
   margin: 0 0 0.4rem;
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  line-height: 1.15;
 }
 
 .toy-drop-off__locations a {
+  margin-top: auto;
   color: inherit;
   text-decoration: underline;
 }
