@@ -11,46 +11,6 @@
   text-shadow: none;
 }
 
-.sponsor-hero {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(1.5rem, 5vw, 4.5rem);
-  padding: clamp(1.6rem, 5vw, 4.75rem);
-  border: 1px solid rgba(226, 182, 73, 0.5);
-  border-radius: 22px;
-  background: radial-gradient(ellipse at 90% 0%, #672a22, transparent 70%), #261812;
-}
-
-.sponsor-hero img {
-  width: clamp(100px, 16vw, 190px);
-  height: auto;
-  mix-blend-mode: screen;
-}
-
-.sponsor-hero h1 {
-  max-width: 15ch;
-  margin: 0.2em 0 0.3em;
-  color: #fff2ce;
-  font-size: clamp(2.8rem, 7vw, 6.4rem);
-  line-height: 0.94;
-}
-
-.sponsor-hero p {
-  color: #f4e5c7;
-}
-
-.sponsor-hero .anniversary {
-  color: #fbd576;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.sponsor-hero .sponsor-event-date {
-  font-weight: 700;
-}
-
 .sponsor-tiers,
 .sponsor-more > section {
   border-radius: 20px;
@@ -59,17 +19,14 @@
   color: var(--sponsor-ink);
 }
 
-.sponsor-tiers {
-  margin-top: clamp(1rem, 3vw, 2rem);
-}
-
+.sponsor-tiers h1,
 .sponsor-tiers h2,
 .sponsor-more h2,
 .sponsor-tiers h3 {
   color: var(--sponsor-red);
 }
 
-.sponsor-tiers h2,
+.sponsor-tiers h1,
 .sponsor-more h2 {
   margin-bottom: 0.65rem;
   font-size: clamp(1.8rem, 4vw, 3rem);
@@ -211,13 +168,8 @@
 }
 
 @media (max-width: 620px) {
-  .sponsor-hero,
   .toy-drive-sponsor .levels,
   .sponsor-more {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .sponsor-hero {
-    gap: 0.85rem;
   }
 }
