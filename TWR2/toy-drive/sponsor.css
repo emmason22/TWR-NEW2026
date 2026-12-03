@@ -1,5 +1,5 @@
 .toy-drive-sponsor {
-  width: min(900px, calc(100% - 32px));
+  width: min(1320px, calc(100% - 32px));
   margin: clamp(16px, 5vw, 56px) auto;
   padding: clamp(20px, 5vw, 56px);
   border: 1px solid var(--primary-color);
@@ -54,9 +54,21 @@
 
 .toy-drive-sponsor .levels {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.8rem;
   margin: 1rem 0 1.5rem;
+}
+
+@media (max-width: 1099px) {
+  .toy-drive-sponsor .levels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .toy-drive-sponsor .levels {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .toy-drive-sponsor .levels article {
@@ -81,6 +93,20 @@
 .toy-drive-sponsor a {
   color: #fbe8a5;
   text-decoration: underline;
+}
+
+.toy-drive-sponsor .sponsor-checkout {
+  margin-top: 1rem;
+  border: 2px solid #fbe8a5;
+  background: #fbe8a5;
+  color: #061322;
+  text-decoration: none;
+}
+
+.toy-drive-sponsor .sponsor-checkout:hover,
+.toy-drive-sponsor .sponsor-checkout:focus-visible {
+  background: #061322;
+  color: #fbe8a5;
 }
 
 .toy-drive-sponsor footer p {
