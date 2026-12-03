@@ -1094,7 +1094,12 @@ CHARITIES SECTION — LOGOS + DONATE QR
 
 .toy-drop-off {
   margin-block: var(--spacing-xl);
-  scroll-margin-top: 290px;
+}
+
+.toy-drop-off h1 {
+  color: var(--primary-color);
+  font-size: clamp(2rem, 6vw, 4rem);
+  line-height: 1.1;
 }
 
 .toy-drop-off__locations {
@@ -1630,10 +1635,6 @@ RESPONSIVE
 
   .donate-bar {
     position: static;
-  }
-
-  .toy-drop-off {
-    scroll-margin-top: 100px;
   }
 
   .donate-section {
