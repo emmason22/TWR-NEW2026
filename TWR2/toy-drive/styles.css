@@ -4,14 +4,14 @@ ROOT & GLOBAL STYLES – MATCH POSTER
 
 :root {
   --primary-color: #e2b649;
-  --secondary-color: #051933;
+  --secondary-color: #1d130f;
   --accent-color: #d6452f;
   --success-color: #1d6b3c;
   --warning-color: #f57c00;
   --text-dark: #f3e7c5;
   --text-light: #c6b68a;
-  --bg-light: #0d2747;
-  --bg-white: #07152b;
+  --bg-light: #34221a;
+  --bg-white: #211611;
   --border-color: rgba(255, 255, 255, 0.1);
 
   /* Fonts */
@@ -41,17 +41,14 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Global body + starry background */
+/* Warm paper, brick red, and amber from the event poster. */
 body {
   font-family: var(--font-primary);
   font-weight: 300;
   line-height: 1.65;
   color: var(--text-dark);
-  background-image: url('StarryBackground-1200.webp');
-  background-size: cover;
-  background-repeat: repeat-y;
-  background-position: center top;
-  background-attachment: fixed;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% 0%, #54271a, transparent 52rem), #1d130f;
 }
 
 .visually-hidden {
@@ -368,7 +365,7 @@ NAVIGATION
 ============================================= */
 
 .navbar {
-  background: rgba(5, 25, 51, 0.98);
+  background: rgba(33, 22, 17, 0.98);
   color: var(--text-dark);
   padding: var(--spacing-md) 0;
   position: sticky;
@@ -546,7 +543,7 @@ EVENT COUNTDOWN
   color: var(--text-dark);
   background:
     radial-gradient(circle at 50% 0%, rgba(214, 69, 47, 0.22), transparent 42%),
-    linear-gradient(180deg, #07152b 0%, #020814 100%);
+    linear-gradient(180deg, #34221a 0%, #1d130f 100%);
   border-top: 2px solid rgba(226, 182, 73, 0.8);
   border-bottom: 2px solid rgba(226, 182, 73, 0.8);
   overflow: hidden;
@@ -688,7 +685,7 @@ DONATE NOW BAR – STICKY GOLD STRIP BELOW HERO
   border: 3px solid #fbe8a5;
   border-radius: 999px;
   color: #fbe8a5;
-  background: #061322;
+  background: #211611;
   box-shadow: var(--shadow-md);
   font-family: "Bangers", var(--font-heading), system-ui;
   font-size: clamp(1rem, 1.4vw, 1.2rem);
@@ -703,7 +700,7 @@ DONATE NOW BAR – STICKY GOLD STRIP BELOW HERO
 
 .event-action-btn:hover,
 .event-action-btn:focus-visible {
-  background: #0b223d;
+  background: #3a241c;
   box-shadow: var(--shadow-lg);
   transform: translateY(-2px);
 }
@@ -716,9 +713,9 @@ DONATE NOW BAR – STICKY GOLD STRIP BELOW HERO
 .event-action-btn--sponsor {
   flex-basis: 330px;
   flex-direction: column;
-  color: #061322;
+  color: #211611;
   background: #fff4c7;
-  border-color: #061322;
+  border-color: #211611;
 }
 
 .event-action-btn--sponsor:hover,
@@ -739,7 +736,7 @@ DONATE NOW BAR – STICKY GOLD STRIP BELOW HERO
 }
 
 .donate-btn {
-  background: #061322;
+  background: #211611;
   color: #fbe8a5;
   padding: var(--spacing-sm) var(--spacing-xl);
   border-radius: 999px;
@@ -756,7 +753,7 @@ DONATE NOW BAR – STICKY GOLD STRIP BELOW HERO
 }
 
 .donate-btn:hover {
-  background: #0b223d;
+  background: #3a241c;
   transform: scale(1.06);
   box-shadow: var(--shadow-lg);
 }
@@ -803,7 +800,7 @@ EVENT DETAILS — CLEAN LAYOUT
 .event-details {
   padding: var(--spacing-xxl) 0;
   padding-bottom: calc(var(--spacing-xxl) * 1.8);
-  background-color: rgba(5, 25, 51, 0.9);
+  background-color: rgba(33, 22, 17, 0.9);
 }
 
 .event-flex {
@@ -899,7 +896,7 @@ BANDS SECTION — IMAGES + DARK OVERLAY
   min-height: 44px;
   border: 2px solid #ffd447;
   border-radius: 999px;
-  background: rgba(5, 25, 51, 0.94);
+  background: rgba(33, 22, 17, 0.94);
   color: #fff7dc;
   font-family: var(--font-heading);
   font-weight: 700;
@@ -1032,7 +1029,7 @@ CHARITIES SECTION — LOGOS + DONATE QR
 
 .charities {
   padding: var(--spacing-xxl) 0;
-  background-color: rgba(5, 25, 51, 0.9);
+  background-color: rgba(33, 22, 17, 0.9);
 }
 
 .charities-intro {
@@ -1168,6 +1165,14 @@ CHARITIES SECTION — LOGOS + DONATE QR
 
 .donate-section.qr-showcase {
   border-radius: 20px;
+}
+
+.donate-section.qr-showcase[data-qr-donations] {
+  background: radial-gradient(ellipse at top, #55231d, #211611 75%);
+}
+
+.donate-section.qr-showcase[data-qr-donations] .donation-qr-card {
+  background: #241711;
 }
 
 .donate-section :is(.qr-view-link, .qr-copy-email) {
@@ -1390,7 +1395,7 @@ CALL TO ACTION
 .call-to-action {
   background: radial-gradient(circle at center,
     rgba(20, 58, 99, 0.95) 0%,
-    rgba(5, 25, 51, 0.95) 70%);
+    rgba(33, 22, 17, 0.95) 70%);
   color: var(--text-dark);
   padding: var(--spacing-xxl) 0;
   text-align: center;
@@ -1588,11 +1593,6 @@ RESPONSIVE
 ============================================= */
 
 @media (max-width: 980px) {
-  body {
-    background-image: linear-gradient(180deg, #07152b 0%, #020814 100%);
-    background-attachment: scroll;
-  }
-
   .header-inner {
     grid-template-columns: auto auto;
     grid-template-areas:
@@ -1691,7 +1691,7 @@ RESPONSIVE
     top: 100%;
     right: 0;
     left: 0;
-    background: rgba(5, 25, 51, 0.98);
+    background: rgba(33, 22, 17, 0.98);
     flex-direction: column;
     padding: var(--spacing-lg);
     gap: var(--spacing-md);

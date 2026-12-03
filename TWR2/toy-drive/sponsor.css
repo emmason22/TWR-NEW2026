@@ -99,13 +99,13 @@
   margin-top: 1rem;
   border: 2px solid #fbe8a5;
   background: #fbe8a5;
-  color: #061322;
+  color: #211611;
   text-decoration: none;
 }
 
 .toy-drive-sponsor .sponsor-checkout:hover,
 .toy-drive-sponsor .sponsor-checkout:focus-visible {
-  background: #061322;
+  background: #211611;
   color: #fbe8a5;
 }
 
