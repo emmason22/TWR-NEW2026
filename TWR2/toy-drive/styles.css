@@ -91,222 +91,6 @@ img {
 }
 
 /* =============================================
-SHARED SITE HEADER (MATCHES MAIN SITE)
-============================================= */
-
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 130;
-  background: #000;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-}
-
-.header-inner {
-  max-width: 1320px;
-  margin: 0 auto;
-  padding: 14px 20px;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  grid-template-areas: "brand nav actions";
-  align-items: center;
-  gap: 14px;
-}
-
-.brand {
-  grid-area: brand;
-  display: inline-flex;
-  align-items: center;
-  text-decoration: none;
-}
-
-.brand-logo {
-  width: 88px;
-  height: auto;
-  display: block;
-}
-
-.nav-toggle {
-  display: none;
-  grid-area: toggle;
-  width: 46px;
-  height: 40px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: #0c1524;
-  color: #fff;
-  cursor: pointer;
-  align-items: center;
-  justify-content: center;
-  padding: 8px;
-  gap: 5px;
-  flex-direction: column;
-}
-
-.nav-toggle span {
-  display: block;
-  width: 20px;
-  height: 2px;
-  background: #fff;
-}
-
-.site-nav {
-  grid-area: nav;
-  display: flex;
-  gap: clamp(10px, 1.6vw, 20px);
-  align-items: center;
-  justify-content: flex-start;
-  flex-wrap: nowrap;
-  min-width: 0;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.site-nav::-webkit-scrollbar {
-  display: none;
-}
-
-.site-nav a {
-  text-decoration: none;
-  font-family: "Oswald", sans-serif;
-  font-weight: 700;
-  font-size: clamp(11px, 1vw, 15px);
-  color: #fff;
-  white-space: nowrap;
-}
-
-.site-nav a:hover {
-  color: #fcb212;
-}
-
-.site-nav .nav-dropdown {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  padding-bottom: 10px;
-  margin-bottom: -10px;
-}
-
-.site-nav .nav-dropdown-trigger::after {
-  content: "▾";
-  margin-left: 6px;
-  font-size: 11px;
-}
-
-.site-nav .nav-submenu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  min-width: 190px;
-  padding: 10px 12px;
-  background: #050505;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
-  z-index: 40;
-}
-
-.site-nav .nav-submenu a {
-  display: block;
-  padding: 6px 0;
-  min-height: 40px;
-  font-size: 13px;
-}
-
-.site-nav .nav-dropdown:hover .nav-submenu,
-.site-nav .nav-dropdown:focus-within .nav-submenu {
-  display: block;
-}
-
-.header-actions {
-  grid-area: actions;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex: 0 0 auto;
-}
-
-.site-header .donate-btn {
-  text-decoration: none;
-  font-family: "Oswald", sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  background: #fcb212;
-  color: #000;
-  border: 1px solid #fcb212;
-  padding: 12px 18px;
-  border-radius: 0;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: none;
-  text-transform: uppercase;
-}
-
-.site-header .donate-btn:hover {
-  filter: brightness(0.95);
-  transform: none;
-  box-shadow: none;
-}
-
-.site-header .volunteer-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 11px 14px;
-  border: 1px solid #fff;
-  background: transparent;
-  color: #fff;
-  text-decoration: none;
-  font-family: "Oswald", sans-serif;
-  font-size: 0.9rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-}
-
-.site-header .volunteer-btn:hover,
-.site-header .volunteer-btn:focus-visible {
-  background: #fff;
-  color: #000;
-}
-
-.site-header .wishlist-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 11px 14px;
-  color: #fff;
-  border: 1px solid #fff;
-  background: #000;
-  border-radius: 0;
-  text-decoration: none;
-  font-family: "Oswald", sans-serif;
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  text-align: center;
-  white-space: nowrap;
-}
-
-.site-header .wishlist-btn:hover,
-.site-header .wishlist-btn:focus-visible {
-  background: #fff;
-  color: #000;
-}
-
-.site-header.nav-open .nav-toggle span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-
-.site-header.nav-open .nav-toggle span:nth-child(2) {
-  opacity: 0;
-}
-
-.site-header.nav-open .nav-toggle span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-
-/* =============================================
 TYPOGRAPHY
 ============================================= */
 
@@ -450,7 +234,6 @@ NAVIGATION
   transform: translateY(-6px) rotate(-45deg);
 }
 
-.site-header .brand-logo,
 .footer-logo-img {
   mix-blend-mode: screen;
 }
@@ -1214,7 +997,6 @@ CHARITIES SECTION — LOGOS + DONATE QR
 
 .donate-section {
   margin-block: var(--spacing-xl);
-  scroll-margin-top: calc(112px + var(--toy-drive-nav-height, 0px));
   text-align: center;
 }
 
@@ -1637,88 +1419,8 @@ RESPONSIVE
 ============================================= */
 
 @media (max-width: 980px) {
-  .header-inner {
-    grid-template-columns: auto auto;
-    grid-template-areas:
-      "brand toggle"
-      "actions actions"
-      "nav nav";
-    gap: 8px;
-    padding: 12px 14px;
-  }
-
-  .brand {
-    justify-content: flex-start;
-  }
-
-  .nav-toggle {
-    display: inline-flex;
-    justify-self: end;
-  }
-
-  .header-actions {
-    justify-content: flex-start;
-    flex-wrap: wrap;
-  }
-
-  .site-header .donate-btn {
-    padding: 10px 14px;
-    font-size: 0.9rem;
-  }
-
-  .site-header .volunteer-btn {
-    padding: 8px 12px;
-    font-size: 0.82rem;
-  }
-
-  .site-nav {
-    display: none;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-start;
-    overflow: visible;
-    gap: 8px;
-    padding: 6px 0 4px;
-  }
-
-  .site-header.nav-open .site-nav {
-    display: flex;
-  }
-
-  .site-nav a {
-    font-size: 13px;
-  }
-
-  .site-nav .nav-dropdown {
-    display: block;
-    width: 100%;
-    padding-bottom: 0;
-    margin-bottom: 0;
-  }
-
-  .site-nav .nav-submenu {
-    position: static;
-    display: block;
-    min-width: 0;
-    border: 0;
-    box-shadow: none;
-    padding: 0 0 0 14px;
-    margin-top: 0;
-    background: transparent;
-  }
-
-  .site-nav .nav-submenu a {
-    display: block;
-    width: 100%;
-    min-height: 34px;
-  }
-
   .donate-bar {
     position: static;
-  }
-
-  .donate-section {
-    scroll-margin-top: calc(100px + var(--toy-drive-nav-height, 0px));
   }
 
   .menu-toggle {
@@ -1798,26 +1500,6 @@ RESPONSIVE
   }
 }
 
-@media (min-width: 981px) {
-  .header-inner {
-    grid-template-columns: auto auto;
-    grid-template-areas:
-      "brand actions"
-      "nav nav";
-  }
-
-  .site-nav {
-    justify-content: flex-start;
-    flex-wrap: wrap;
-    overflow: visible;
-    gap: 8px 14px;
-  }
-
-  .site-nav a {
-    font-size: clamp(12px, 1.1vw, 14px);
-  }
-}
-
 @media (max-width: 640px) {
   .container {
     padding-inline: var(--spacing-md);
@@ -1862,11 +1544,6 @@ RESPONSIVE
   .past-drive-card img {
     height: auto;
     aspect-ratio: 2 / 3;
-  }
-
-  .site-header .donate-btn {
-    padding: 8px 12px;
-    font-size: 0.82rem;
   }
 
   h1,

@@ -78,10 +78,11 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@500;600;700&family=Roboto:wght@300;400;700&display=swap"></noscript>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="styles.css?v=34" />
+    <link rel="stylesheet" href="styles.css?v=35" />
     <link rel="stylesheet" href="../../donation-qr.css?v=1" />
   <script src="/scripts/meta-pixel.js?v=1" defer></script>
-    <link rel="stylesheet" href="toy-drive-nav.css?v=2" />
+    <link rel="stylesheet" href="toy-drive-nav.css?v=3" />
+    <script src="toy-drive-header.js" defer></script>
 </head>
 
 <body>
@@ -94,13 +95,14 @@
         <a class="brand" href="../../index.html" aria-label="Tonight We Ride home">
             <img class="brand-logo" src="../../assets/optimized/twr-logo-512.webp" width="512" height="512" alt="Tonight We Ride logo" />
         </a>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="toyDriveNav">
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="toyDriveNav">
             <span></span>
             <span></span>
             <span></span>
         </button>
         <nav class="site-nav" id="toyDriveNav" aria-label="Primary navigation">
             <a href="../../index.html" title="Return to Tonight We Ride homepage">TWR Home</a>
+            <a href="ToyDrive.html">Toy Drive</a>
             <a href="../../about.html">About</a>
             <a href="../../veteran-outreach.html">Veteran Outreach</a>
             <a href="../../homeless-outreach.html">Homeless Outreach</a>
@@ -117,15 +119,6 @@
             <a class="wishlist-btn" href="https://www.amazon.com/hz/wishlist/ls/N95PLY45QFCL?ref_=wl_share" target="_blank" rel="noopener noreferrer" aria-label="Shop our Current Greatest Needs on Amazon">CURRENT GREATEST NEEDS</a>
         </div>
     </div>
-    <nav class="toy-drive-sticky" aria-label="Toy Drive navigation">
-      <div class="toy-drive-sticky__links">
-        <a href="ToyDrive.html" aria-current="page">Toy Drive</a>
-        <a href="donate.html">Donate Now</a>
-        <a href="drop-off.html">Toy Drop-Off</a>
-        <a href="sponsor.html">Become a Sponsor</a>
-        <a href="media-kit.html">Media Kit</a>
-      </div>
-    </nav>
 </header>
 
 <main id="main-content">
@@ -582,7 +575,7 @@
     </div>
 </footer>
 
-<script src="script.js?v=5"></script>
+<script src="script.js?v=6"></script>
 <script src="../../scripts/event-countdown.js?v=2" defer></script>
 <script src="../../scripts/donation-qr.js?v=2" defer></script>
 

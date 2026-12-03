@@ -68,37 +68,16 @@ a {
   margin-inline: auto;
 }
 
-.kit-header {
-  position: absolute;
-  inset: var(--toy-drive-nav-height, 0px) 0 auto;
-  z-index: 10;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
-  color: var(--white);
-}
-
-.kit-header__inner {
-  min-height: 88px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px;
-}
-
-.kit-logo {
-  width: 176px;
-  max-height: 62px;
-  object-fit: contain;
-}
-
-.kit-logo,
 .kit-footer img {
   mix-blend-mode: screen;
 }
 
 .kit-nav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: clamp(18px, 2.8vw, 36px);
+  gap: 0.35rem clamp(12px, 2vw, 24px);
+  margin-top: 16px;
   font-family: "Oswald", sans-serif;
   font-size: 0.87rem;
   font-weight: 600;
@@ -126,7 +105,6 @@ a {
 }
 
 .hero {
-  --hero-poster-top: 88px;
   position: relative;
   min-height: 880px;
   display: grid;
@@ -145,9 +123,9 @@ a {
 .hero__art {
   background-color: var(--navy);
   background-image: url("ToyDrive27-1024.webp");
-  background-position: right var(--hero-poster-top);
+  background-position: right top;
   background-repeat: no-repeat;
-  background-size: auto calc(100% - var(--hero-poster-top));
+  background-size: auto 100%;
 }
 
 .hero__wash {
@@ -263,10 +241,6 @@ a {
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 34px;
-}
-
-.media-downloads {
-  scroll-margin-top: 110px;
 }
 
 .button {
@@ -1317,14 +1291,6 @@ a {
 }
 
 @media (max-width: 960px) {
-  .kit-header__inner {
-    min-height: 78px;
-  }
-
-  .kit-nav a:not(.kit-nav__cta) {
-    display: none;
-  }
-
   .hero {
     min-height: 820px;
   }
@@ -1332,10 +1298,6 @@ a {
   .hero__wash {
     background:
       linear-gradient(90deg, rgba(89, 15, 39, 0.98) 0%, rgba(116, 21, 47, 0.86) 34%, rgba(116, 21, 47, 0.44) 58%, rgba(116, 21, 47, 0.1) 80%, rgba(116, 21, 47, 0) 94%);
-  }
-
-  .hero {
-    --hero-poster-top: 78px;
   }
 
   .story-grid,
@@ -1387,10 +1349,6 @@ a {
     --shell: min(100% - 28px, 1180px);
   }
 
-  .kit-logo {
-    width: 142px;
-  }
-
   .kit-nav__cta {
     padding: 9px 11px;
     font-size: 0.76rem;
@@ -1401,7 +1359,7 @@ a {
   }
 
   .hero__art {
-    background-position: 67% var(--hero-poster-top);
+    background-position: 67% top;
   }
 
   .hero__wash {
@@ -1620,7 +1578,7 @@ a {
     font-size: 10pt;
   }
 
-  .kit-header,
+  .kit-nav,
   .hero__actions,
   .media-downloads,
   .closing,
