@@ -1165,6 +1165,13 @@ CHARITIES SECTION — LOGOS + DONATE QR
   margin: 0 auto 1rem;
 }
 
+.toy-drop-off__locations .toy-drop-off__logo--dark {
+  padding: 0.65rem;
+  border-radius: 8px;
+  background: #211611;
+  mix-blend-mode: normal;
+}
+
 .toy-drop-off__locations h3 {
   margin: 0 0 0.4rem;
   color: #6d2a20;
