@@ -1,111 +1,93 @@
-:root {
-  --green: #184838;
-  --red: #981f35;
-  --gold: #b59752;
-  color: #202823;
-  background: #fff;
-  font-family: system-ui, sans-serif;
-  line-height: 1.55;
-}
-
-body {
-  margin: 0;
-  border-block: 8px solid var(--green);
-}
-
-main {
-  max-width: 900px;
-  margin-inline: auto;
+.toy-drive-sponsor {
+  width: min(900px, calc(100% - 32px));
+  margin: clamp(16px, 5vw, 56px) auto;
   padding: clamp(20px, 5vw, 56px);
+  border: 1px solid var(--primary-color);
+  border-radius: 20px;
+  background: var(--bg-white);
+  box-shadow: var(--shadow-lg);
 }
 
-header,
-footer {
-  color: var(--green);
+.toy-drive-sponsor header,
+.toy-drive-sponsor footer {
   text-align: center;
 }
 
-header img {
+.toy-drive-sponsor header img {
+  margin: 0 auto 1rem;
   object-fit: contain;
 }
 
-header p,
-footer p {
-  margin: 0.3rem 0;
+.toy-drive-sponsor .anniversary,
+.toy-drive-sponsor h1,
+.toy-drive-sponsor h2,
+.toy-drive-sponsor .levels h3 span {
+  color: #fbe8a5;
 }
 
-.anniversary,
-h1,
-.levels h3 span {
-  color: var(--red);
-}
-
-.anniversary {
-  font-size: clamp(1.3rem, 4vw, 2rem);
+.toy-drive-sponsor .anniversary {
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
   font-weight: 700;
 }
 
-h1 {
+.toy-drive-sponsor h1 {
   margin: 0.2em 0;
-  font-size: clamp(1.75rem, 5vw, 3rem);
-  line-height: 1.12;
+  font-size: clamp(2rem, 6vw, 4rem);
+  line-height: 1.05;
 }
 
-h2,
-h3,
-a {
-  color: var(--green);
+.toy-drive-sponsor h2 {
+  margin-bottom: 0.65rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--primary-color);
 }
 
-h2 {
-  border-bottom: 2px solid var(--gold);
-  line-height: 1.2;
-  padding-bottom: 0.4em;
-}
-
-section,
-footer {
+.toy-drive-sponsor section,
+.toy-drive-sponsor footer {
   margin-top: 2.5rem;
 }
 
-.starting-price {
+.toy-drive-sponsor .starting-price {
+  margin-top: 1rem;
   text-align: center;
 }
 
-.levels {
+.toy-drive-sponsor .levels {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
   gap: 0.8rem;
+  margin: 1rem 0 1.5rem;
 }
 
-.levels article {
-  background: #e6efe9;
-  border-inline-start: 4px solid var(--gold);
+.toy-drive-sponsor .levels article {
   padding: 1rem 1.15rem;
+  border-inline-start: 4px solid var(--primary-color);
+  border-radius: 8px;
+  background: var(--bg-light);
 }
 
-.levels article:nth-child(even) {
-  background: #f6f2e8;
-}
-
-.levels h3 {
+.toy-drive-sponsor .levels h3 {
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
-  margin: 0;
+  margin: 0 0 0.4rem;
 }
 
-.levels ul {
-  margin-bottom: 0;
+.toy-drive-sponsor .levels ul {
   padding-inline-start: 1.2rem;
 }
 
-footer p {
+.toy-drive-sponsor a {
+  color: #fbe8a5;
+  text-decoration: underline;
+}
+
+.toy-drive-sponsor footer p {
   font-size: 1.3rem;
   font-weight: 700;
 }
 
-address {
+.toy-drive-sponsor address {
   font-style: normal;
 }
