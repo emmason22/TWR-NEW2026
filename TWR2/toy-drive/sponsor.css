@@ -146,7 +146,7 @@
   color: var(--sponsor-red);
 }
 
-.toy-drive-sponsor .community-tier ul {
+.toy-drive-sponsor .levels article:has(.sponsor-checkout) ul {
   margin-bottom: 1rem;
 }
 
