@@ -1190,7 +1190,7 @@ CHARITIES SECTION — LOGOS + DONATE QR
 
 .donate-section {
   margin-block: var(--spacing-xl);
-  scroll-margin-top: 112px;
+  scroll-margin-top: calc(112px + var(--toy-drive-nav-height, 0px));
   text-align: center;
 }
 
@@ -1694,7 +1694,7 @@ RESPONSIVE
   }
 
   .donate-section {
-    scroll-margin-top: 100px;
+    scroll-margin-top: calc(100px + var(--toy-drive-nav-height, 0px));
   }
 
   .menu-toggle {

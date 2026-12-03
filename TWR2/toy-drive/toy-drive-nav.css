@@ -1,0 +1,68 @@
+:root {
+  --toy-drive-nav-height: 58px;
+}
+
+.toy-drive-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 140;
+  min-height: var(--toy-drive-nav-height);
+  border-block: 1px solid #8d632c;
+  background: #2b1913;
+}
+
+.site-header .toy-drive-sticky {
+  position: static;
+}
+
+.toy-drive-sticky__links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.25rem, 1.5vw, 1rem);
+  width: min(100%, 1200px);
+  min-height: calc(var(--toy-drive-nav-height) - 2px);
+  margin-inline: auto;
+  padding: 4px 12px;
+  overflow-x: auto;
+}
+
+.toy-drive-sticky a {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: clamp(0.65rem, 1.7vw, 1.3rem);
+  border-radius: 6px;
+  color: #fff0ca;
+  font: 700 0.9rem/1.2 system-ui, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.toy-drive-sticky a:is(:hover, :focus-visible) {
+  background: #503025;
+  color: #fff;
+}
+
+.toy-drive-sticky a:focus-visible {
+  outline: 2px solid #f1bd45;
+  outline-offset: -2px;
+}
+
+.toy-drive-sticky a[aria-current="page"] {
+  background: #e2b649;
+  color: #211611;
+}
+
+@media (max-width: 650px) {
+  .toy-drive-sticky__links {
+    justify-content: flex-start;
+  }
+}
+
+@media print {
+  .toy-drive-sticky {
+    display: none;
+  }
+}
