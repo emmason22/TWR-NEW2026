@@ -443,7 +443,7 @@ a {
   place-items: center;
   padding: 24px;
   border: 1px solid rgba(16, 32, 43, 0.12);
-  background: var(--cream);
+  background: transparent;
   transition: border-color 160ms ease, transform 160ms ease;
 }
 
@@ -458,6 +458,7 @@ a {
   max-width: 280px;
   max-height: 110px;
   object-fit: contain;
+  mix-blend-mode: multiply;
 }
 
 .beneficiary-logo:first-child img {
@@ -1531,11 +1532,12 @@ a {
   }
 
   .supporter-card {
-    min-height: 230px;
+    min-height: 0;
+    padding: 16px;
   }
 
   .supporter-card h4 {
-    margin-top: 22px;
+    margin-top: 12px;
   }
 
   .value-grid,
